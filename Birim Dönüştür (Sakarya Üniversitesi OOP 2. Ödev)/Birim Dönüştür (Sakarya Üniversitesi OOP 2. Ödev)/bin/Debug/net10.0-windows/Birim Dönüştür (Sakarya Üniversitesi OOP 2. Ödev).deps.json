@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Birim Dönüştür (Sakarya Üniversitesi OOP 2. Ödev)/1.0.0": {
+        "runtime": {
+          "Birim Dönüştür (Sakarya Üniversitesi OOP 2. Ödev).dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Birim Dönüştür (Sakarya Üniversitesi OOP 2. Ödev)/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
